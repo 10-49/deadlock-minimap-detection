@@ -7,12 +7,11 @@ In fast-paced games like *Deadlock*, players have to track both immediate 3D com
 - **Size:** 378 minimap screenshots, 4,100 bounding boxes annotated in CVAT (Pascal VOC XML format)
 - **Classes:** `Ally_Icon` (2,034), `Enemy_Icon` (1,633), `Self_marker` (433)
 - **Split:** Match-isolated 70% Train (264) / 15% Validation (56) / 15% Test (58) by match prefix (`m1`–`m7`) to prevent frame leakage
-- **Dataset / Images:** `[INSERT GOOGLE DRIVE OR DATASET LINK HERE]` *(excluded from GitHub per repository size/redistribution guidelines)*
 
 ## Repository Structure & Colab Notebooks
-- `method1_hog_svm.ipynb` — Classical baseline using HOG descriptors + Linear SVM (`scikit-image`, `scikit-learn`) `[INSERT COLAB LINK IF USED]`
-- `method2_yolov8n.ipynb` — Single-stage anchor-free detector (`ultralytics` YOLOv8n) `[INSERT COLAB LINK IF USED]`
-- `method3_faster_rcnn.ipynb` — Two-stage detector (`torchvision` Faster R-CNN ResNet-50 FPN) `[INSERT COLAB LINK IF USED]`
+- `method1_hog_svm.ipynb` — Classical baseline using HOG descriptors + Linear SVM (`scikit-image`, `scikit-learn`) 
+- `method2_yolov8n.ipynb` — Single-stage anchor-free detector (`ultralytics` YOLOv8n) 
+- `method3_faster_rcnn.ipynb` — Two-stage detector (`torchvision` Faster R-CNN ResNet-50 FPN) 
 
 ## How to Run
 1. Open any of the three `.ipynb` notebooks in Google Colab with a **T4 GPU** runtime enabled (`Runtime -> Change runtime type -> T4 GPU`).
